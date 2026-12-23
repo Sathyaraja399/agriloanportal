@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "salini",
+      "mobile": "6380031132",
+      "password": "$2b$10$EmzNm6i1Aoc.KXdyZnnEl.d2Nwtfvz6rxTxpcHg76GNRjosKYnC5W"
+    },
+    {
+      "id": 2,
+      "name": "Vaishnavi C",
+      "mobile": "8428452946",
+      "password": "$2b$10$iUEKt/38ZOLw37bSLbppou7eQppAWyGRD/u5U6FvfDDFcciNBwcCG"
+    }
+  ],
+  "admins": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2b$10$PTny/0.fqMwFq45CSRUgeOe9rwcqsIvggAoWfpEhmMMYmp2U/hAPG"
+    }
+  ],
+  "loans": []
+}
